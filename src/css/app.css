@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-background: black;
+  --color-card: #121212;
+  --color-default: #1f1f1f;
+  --color-hover: #2A2A2A;
+
+  /* Heights */
+  --spacing-header-height: 64px;
+
+  /* Breakpoints */
+  --breakpoint-sp-md: 1000px;
+
+  /* Animations */
+  --animate-marquee: marquee 30s linear infinite alternate;
+  @keyframes marquee {
+    0% {
+      transform: translateX(-50%);
+    }
+    100% {
+      transform: translateX(50%);
+    }
+  }
+}
